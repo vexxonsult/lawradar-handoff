@@ -16,9 +16,10 @@
   },
   "motor_input": {
     "schema": "lawradar-motor-input-v1",
-    "report_date": "2026-11-29",
+    "report_date": "2026-12-01",
     "delta_changed_sources": [
       "jorf-summaries-latest.json",
+      "eurlex-oj-latest.json",
       "consultdd-latest.json"
     ],
     "handled_source_files": [
@@ -27,360 +28,825 @@
     ],
     "excluded_historical_candidates": [
       {
-        "source_id": "jorf:JORFTEXT000000196772",
-        "publication_date": "1996-11-24",
+        "source_id": "jorf:JORFTEXT000000607821",
+        "publication_date": "2006-07-04",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000197151",
-        "publication_date": "1999-04-17",
+        "source_id": "jorf:JORFTEXT000000668093",
+        "publication_date": "1901-08-17",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000208382",
-        "publication_date": "2000-08-29",
+        "source_id": "jorf:JORFTEXT000000792695",
+        "publication_date": "2006-07-04",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000234352",
-        "publication_date": "2002-12-27",
+        "source_id": "jorf:JORFTEXT000000888573",
+        "publication_date": "1951-06-08",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000234353",
-        "publication_date": "2002-12-27",
+        "source_id": "jorf:JORFTEXT000020428769",
+        "publication_date": "2009-03-25",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000241970",
-        "publication_date": "2003-09-06",
+        "source_id": "jorf:JORFTEXT000024021430",
+        "publication_date": "2011-05-18",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000393606",
-        "publication_date": "1999-03-21",
+        "source_id": "jorf:JORFTEXT000025202222",
+        "publication_date": "2012-01-27",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000414997",
-        "publication_date": "2003-08-06",
+        "source_id": "jorf:JORFTEXT000025495903",
+        "publication_date": "2012-03-14",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000415548",
-        "publication_date": "2003-08-06",
+        "source_id": "jorf:JORFTEXT000025561635",
+        "publication_date": "2012-03-25",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000417684",
-        "publication_date": "2002-12-27",
+        "source_id": "jorf:JORFTEXT000038175434",
+        "publication_date": "2019-02-28",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000417685",
-        "publication_date": "2002-12-27",
+        "source_id": "jorf:JORFTEXT000038370691",
+        "publication_date": "2019-04-14",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000431104",
-        "publication_date": "2003-12-27",
+        "source_id": "jorf:JORFTEXT000039434533",
+        "publication_date": "2019-12-01",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000435515",
-        "publication_date": "2004-03-02",
+        "source_id": "jorf:JORFTEXT000039494417",
+        "publication_date": "2019-12-13",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000504187",
-        "publication_date": "1966-12-31",
+        "source_id": "jorf:JORFTEXT000042613251",
+        "publication_date": "2020-12-05",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000513153",
-        "publication_date": "1967-10-22",
+        "source_id": "jorf:JORFTEXT000043246555",
+        "publication_date": "2021-03-14",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000590403",
-        "publication_date": "2002-04-30",
+        "source_id": "jorf:JORFTEXT000045316943",
+        "publication_date": "2022-03-09",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000600612",
-        "publication_date": "2002-12-27",
+        "source_id": "jorf:JORFTEXT000050764047",
+        "publication_date": "2024-12-11",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000677154",
-        "publication_date": "1970-04-16",
+        "source_id": "jorf:JORFTEXT000050767911",
+        "publication_date": "2024-12-12",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000684031",
-        "publication_date": "1961-07-30",
+        "source_id": "jorf:JORFTEXT000051380976",
+        "publication_date": "2025-03-27",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000726191",
-        "publication_date": "1993-01-08",
+        "source_id": "jorf:JORFTEXT000052156921",
+        "publication_date": "2025-08-30",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000773181",
-        "publication_date": "2001-10-27",
+        "source_id": "jorf:JORFTEXT000054023214",
+        "publication_date": "2026-05-03",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000783047",
-        "publication_date": "2002-12-27",
+        "source_id": "jorf:JORFTEXT000054200326",
+        "publication_date": "2026-06-05",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000797337",
-        "publication_date": "2003-12-27",
+        "source_id": "jorf:JORFTEXT000054208463",
+        "publication_date": "2026-06-06",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000000804607",
-        "publication_date": "2004-08-17",
+        "source_id": "jorf:JORFTEXT000054268453",
+        "publication_date": "2026-06-18",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000017766770",
-        "publication_date": "2007-12-30",
+        "source_id": "jorf:JORFTEXT000054816536",
+        "publication_date": "2026-09-10",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000019476691",
+        "source_id": "jorf:JORFTEXT000055002614",
+        "publication_date": "2026-10-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000219662",
+        "publication_date": "2000-09-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000341477",
+        "publication_date": "2007-11-17",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000595061",
+        "publication_date": "2003-01-04",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000605816",
+        "publication_date": "2003-07-26",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000635172",
+        "publication_date": "2006-01-26",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000866441",
+        "publication_date": "1988-11-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000018877783",
+        "publication_date": "2008-05-28",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000019209684",
+        "publication_date": "2008-07-18",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000019758031",
+        "publication_date": "2008-11-14",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000020277294",
+        "publication_date": "2009-02-18",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000025825615",
+        "publication_date": "2012-05-08",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000029001649",
+        "publication_date": "2014-05-29",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000032824212",
+        "publication_date": "2016-07-02",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000033421361",
+        "publication_date": "2016-11-19",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000036775354",
+        "publication_date": "2018-04-07",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000036775376",
+        "publication_date": "2018-04-07",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000038889295",
+        "publication_date": "2019-08-07",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000038900418",
+        "publication_date": "2019-08-09",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000039060353",
+        "publication_date": "2019-09-07",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000042545784",
+        "publication_date": "2020-11-22",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000043173340",
+        "publication_date": "2021-02-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000043814461",
+        "publication_date": "2021-07-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000043950479",
+        "publication_date": "2021-08-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000043956924",
+        "publication_date": "2021-08-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000043957268",
+        "publication_date": "2021-08-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000044018513",
+        "publication_date": "2021-09-04",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000044153880",
+        "publication_date": "2021-10-02",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000053158242",
+        "publication_date": "2025-12-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054151894",
+        "publication_date": "2026-05-30",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054424166",
+        "publication_date": "2026-07-14",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054448064",
+        "publication_date": "2026-07-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054471154",
+        "publication_date": "2026-07-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054803823",
+        "publication_date": "2026-09-08",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054842692",
+        "publication_date": "2026-09-16",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055023663",
+        "publication_date": "2026-10-29",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055023940",
+        "publication_date": "2026-10-29",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055063840",
+        "publication_date": "2026-11-06",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055078322",
+        "publication_date": "2026-11-11",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000208839",
+        "publication_date": "1998-11-03",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000235351",
+        "publication_date": "2002-12-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000240700",
+        "publication_date": "2006-06-29",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000256610",
+        "publication_date": "2004-09-04",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000278205",
+        "publication_date": "2007-05-26",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000278719",
+        "publication_date": "2007-06-01",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000297980",
+        "publication_date": "1989-08-22",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000315829",
+        "publication_date": "1957-02-23",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000317767",
+        "publication_date": "1986-08-07",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000339574",
+        "publication_date": "1982-01-01",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000343794",
+        "publication_date": "1991-02-09",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000358070",
+        "publication_date": "1992-07-04",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000361895",
+        "publication_date": "1993-07-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000438720",
+        "publication_date": "2004-06-19",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000448064",
+        "publication_date": "2005-05-17",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000458333",
+        "publication_date": "2006-12-31",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000500151",
+        "publication_date": "1975-10-31",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000503960",
+        "publication_date": "1982-02-13",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000512373",
+        "publication_date": "1891-06-03",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000515842",
+        "publication_date": "1984-07-12",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000516483",
+        "publication_date": "1958-09-26",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000519368",
+        "publication_date": "1982-05-14",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000537300",
+        "publication_date": "1991-08-29",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000564628",
+        "publication_date": "1997-05-08",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000591532",
+        "publication_date": "2002-01-12",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000592236",
+        "publication_date": "2001-12-30",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000606506",
+        "publication_date": "2005-02-16",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000607027",
+        "publication_date": "2005-03-01",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000608850",
+        "publication_date": "2006-06-29",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000612525",
+        "publication_date": "2004-01-28",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000684760",
+        "publication_date": "1964-12-24",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000704427",
+        "publication_date": "1982-12-31",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000728634",
+        "publication_date": "1994-02-16",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000761488",
+        "publication_date": "1999-11-17",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000761763",
+        "publication_date": "2001-08-03",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000770048",
+        "publication_date": "2001-02-20",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000801164",
+        "publication_date": "2004-06-22",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000803872",
+        "publication_date": "2004-06-26",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000819043",
+        "publication_date": "2006-06-14",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000871858",
+        "publication_date": "1988-10-14",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000874702",
+        "publication_date": "1986-07-03",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000000882224",
+        "publication_date": "1993-12-02",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000018088929",
+        "publication_date": "2008-02-09",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000018199387",
+        "publication_date": "2008-03-02",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000019146895",
+        "publication_date": "2008-07-10",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000019146998",
+        "publication_date": "2008-07-10",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000019475675",
         "publication_date": "2008-09-16",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000020284141",
-        "publication_date": "2009-02-20",
+        "source_id": "jorf:JORFTEXT000019476291",
+        "publication_date": "2008-09-16",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000021113744",
-        "publication_date": "2009-10-06",
+        "source_id": "jorf:JORFTEXT000019476367",
+        "publication_date": "2008-09-16",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000022330885",
-        "publication_date": "2010-06-11",
+        "source_id": "jorf:JORFTEXT000019476609",
+        "publication_date": "2008-09-16",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000025540947",
-        "publication_date": "2012-03-20",
+        "source_id": "jorf:JORFTEXT000020343162",
+        "publication_date": "2009-03-05",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000027545790",
-        "publication_date": "2013-06-15",
+        "source_id": "jorf:JORFTEXT000022220619",
+        "publication_date": "2010-05-18",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000028017487",
-        "publication_date": "2013-10-01",
+        "source_id": "jorf:JORFTEXT000023592572",
+        "publication_date": "2011-02-17",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000029299756",
-        "publication_date": "2014-07-29",
+        "source_id": "jorf:JORFTEXT000025242128",
+        "publication_date": "2012-01-31",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000029810192",
-        "publication_date": "2014-11-28",
+        "source_id": "jorf:JORFTEXT000025372392",
+        "publication_date": "2012-02-17",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000036608981",
-        "publication_date": "2018-02-17",
+        "source_id": "jorf:JORFTEXT000026351798",
+        "publication_date": "2012-09-07",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000037075249",
-        "publication_date": "2018-06-16",
+        "source_id": "jorf:JORFTEXT000026810139",
+        "publication_date": "2012-12-22",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000039402803",
-        "publication_date": "2019-11-21",
+        "source_id": "jorf:JORFTEXT000029851802",
+        "publication_date": "2014-12-07",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000042504941",
-        "publication_date": "2020-11-07",
+        "source_id": "jorf:JORFTEXT000030218501",
+        "publication_date": "2015-02-11",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000042845593",
-        "publication_date": "2021-01-01",
+        "source_id": "jorf:JORFTEXT000032576842",
+        "publication_date": "2016-05-25",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000043162528",
-        "publication_date": "2021-02-20",
+        "source_id": "jorf:JORFTEXT000033897475",
+        "publication_date": "2017-01-21",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000044573044",
-        "publication_date": "2021-12-28",
+        "source_id": "jorf:JORFTEXT000038234678",
+        "publication_date": "2019-03-17",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000046550062",
-        "publication_date": "2022-11-13",
+        "source_id": "jorf:JORFTEXT000042665434",
+        "publication_date": "2020-12-15",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000049892203",
-        "publication_date": "2024-07-07",
+        "source_id": "jorf:JORFTEXT000043247053",
+        "publication_date": "2021-03-14",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000049950661",
-        "publication_date": "2024-07-12",
+        "source_id": "jorf:JORFTEXT000044559215",
+        "publication_date": "2021-12-26",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000051132304",
-        "publication_date": "2025-02-05",
+        "source_id": "jorf:JORFTEXT000045582683",
+        "publication_date": "2022-04-15",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000051409641",
-        "publication_date": "2025-04-02",
+        "source_id": "jorf:JORFTEXT000046600264",
+        "publication_date": "2022-11-25",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000053340140",
-        "publication_date": "2026-01-10",
+        "source_id": "jorf:JORFTEXT000048275572",
+        "publication_date": "2023-10-28",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000053398244",
-        "publication_date": "2026-01-24",
+        "source_id": "jorf:JORFTEXT000052177794",
+        "publication_date": "2025-09-02",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000053716876",
-        "publication_date": "2026-03-26",
+        "source_id": "jorf:JORFTEXT000052212434",
+        "publication_date": "2025-09-09",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000054486267",
-        "publication_date": "2026-07-26",
+        "source_id": "jorf:JORFTEXT000052456296",
+        "publication_date": "2025-10-30",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000054734284",
-        "publication_date": "2026-08-23",
+        "source_id": "jorf:JORFTEXT000052597913",
+        "publication_date": "2025-11-19",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       },
       {
-        "source_id": "jorf:JORFTEXT000054734382",
-        "publication_date": "2026-08-23",
+        "source_id": "jorf:JORFTEXT000053407445",
+        "publication_date": "2026-01-28",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000053707088",
+        "publication_date": "2026-03-21",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054427636",
+        "publication_date": "2026-07-16",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000054877144",
+        "publication_date": "2026-09-22",
         "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
       }
     ],
     "excluded_routine_candidates": [
       {
-        "source_id": "jorf:JORFTEXT000055160048",
-        "title": "Arrêté du 27 novembre 2026 portant prise en charge des frais de déplacement et des indemnités de stage des agents engagés dans le cadre d'une action de formation professionnelle statutaire préalable à la titularisation relevant d'un cycle de perfectionnement",
+        "source_id": "jorf:JORFTEXT000055167974",
+        "title": "Arrêté du 26 novembre 2026 autorisant au titre de l'année 2027 l'ouverture des concours externe et interne pour le recrutement de secrétaire d'administration et de contrôle du développement durable de classe supérieure - spécialité contrôle des transports terrestres",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160069",
-        "title": "Arrêté du 25 novembre 2026 fixant le nombre de postes offerts à la liste d'aptitude pour l'accès au corps des techniciens supérieurs du développement durable spécialité exploitation et entretien des infrastructures (EEI) au titre de l'année 2027",
+        "source_id": "jorf:JORFTEXT000055168257",
+        "title": "Décret n° 2026-1106 du 30 novembre 2026 relatif à la mise à disposition et au détachement d'agents hospitaliers auprès d'un groupement territorial social et médico-social",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160087",
-        "title": "Arrêté du 23 novembre 2026 portant délégation de signature pour les opérations de validation électronique et de certification du service fait dans l'application informatique financière de l'Etat (Conseil d'Etat)",
+        "source_id": "jorf:JORFTEXT000055168598",
+        "title": "Arrêté du 26 novembre 2026 portant délégation de signature (cabinet du ministre de l'enseignement supérieur, de la recherche et de l'espace)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160128",
-        "title": "Arrêté du 19 novembre 2026 autorisant l'ouverture des concours externe et externe spécial (Talents) pour le recrutement d'ingénieurs de la statistique, de l'économie et de la donnée stagiaires au titre de l'année 2027",
+        "source_id": "jorf:JORFTEXT000055168630",
+        "title": "Arrêté du 25 novembre 2026 portant admission à la retraite (administrateurs de l'Etat)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160152",
-        "title": "Décision du 26 novembre 2026 portant délégation de signature (Institut national de la statistique et des études économiques)",
+        "source_id": "jorf:JORFTEXT000055168637",
+        "title": "Décret du 30 novembre 2026 portant nomination et promotion dans la réserve opérationnelle",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160220",
-        "title": "Décision du 25 novembre 2026 portant délégation de signature (direction générale de l'enseignement et de la recherche)",
+        "source_id": "jorf:JORFTEXT000055168644",
+        "title": "Décret du 30 novembre 2026 portant nomination et promotion dans l'armée active",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160305",
-        "title": "Arrêté du 26 novembre 2026 portant nomination dans les fonctions de président de formation de jugement à la Cour nationale du droit d'asile (Conseil d'Etat)",
+        "source_id": "jorf:JORFTEXT000055168664",
+        "title": "Arrêté du 19 novembre 2026 portant cessation de fonctions au cabinet du ministre délégué auprès de la ministre de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature, chargé de la transition écologique",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160307",
-        "title": "Arrêté du 26 novembre 2026 portant nomination dans les fonctions d'assesseur à la Cour nationale du droit d'asile",
+        "source_id": "jorf:JORFTEXT000055168672",
+        "title": "Arrêté du 26 novembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160310",
-        "title": "Arrêté du 26 novembre 2026 portant nomination (administration centrale)",
+        "source_id": "jorf:JORFTEXT000055168676",
+        "title": "Arrêté du 26 novembre 2026 portant nomination d'un rapporteur public près l'assemblée du contentieux et les autres formations de jugement du Conseil d'Etat",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160316",
-        "title": "Arrêté du 24 novembre 2026 portant nomination au comité national de l'agriculture biologique de l'Institut national de l'origine et de la qualité",
+        "source_id": "jorf:JORFTEXT000055168681",
+        "title": "Arrêté du 30 novembre 2026 portant nomination (contrôle général économique et financier)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160318",
-        "title": "Arrêté du 24 novembre 2026 portant nomination de la présidente du conseil d'administration de l'Institut national de formation des personnels du ministère de l'agriculture",
+        "source_id": "jorf:JORFTEXT000055168688",
+        "title": "Arrêté du 27 novembre 2026 portant nomination d'un directeur régional et interdépartemental adjoint de l'alimentation, de l'agriculture et de la forêt (Ile-de-France)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160320",
-        "title": "Arrêté du 26 novembre 2026 portant nomination au bureau exécutif du comité interprofessionnel du vin de Champagne",
+        "source_id": "jorf:JORFTEXT000055168691",
+        "title": "Décret du 30 novembre 2026 portant nomination d'un consul général de France à Benghazi - M. D'ARAGON (Henri)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160367",
-        "title": "Arrêté du 26 novembre 2026 portant nomination des membres du collège d'experts placé auprès de l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales et chargé d'instruire les demandes d'indemnisation des victimes du Benfluorex",
+        "source_id": "jorf:JORFTEXT000055168696",
+        "title": "Arrêté du 26 novembre 2026 portant cessation de fonctions et nomination au cabinet du ministre de l'Europe et des affaires étrangères",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160371",
-        "title": "Arrêté du 25 novembre 2026 portant nomination au conseil d'administration de l'Etablissement public d'aménagement de Saint-Etienne",
+        "source_id": "jorf:JORFTEXT000055168705",
+        "title": "Arrêté du 24 novembre 2026 portant nomination au conseil d'orientation de l'Agence de la biomédecine",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160374",
-        "title": "Arrêté du 27 novembre 2026 portant nomination (agents comptables)",
+        "source_id": "jorf:JORFTEXT000055168707",
+        "title": "Arrêté du 27 novembre 2026 portant nomination à la présidence de la commission d'examen des circonstances de l'exposition à l'amiante visée à l'article 7 du décret n° 2001-963 du 23 octobre 2001 relatif au Fonds d'indemnisation des victimes de l'amiante institué par l'article 53 de la loi n° 2000-1257 du 23 décembre 2000 de financement de la sécurité sociale pour 2001",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160399",
-        "title": "Avis relatif à l'ouverture des concours au titre de l'année 2027 pour l'admission à l'école du personnel paramédical des armées et à l'accès à la formation au diplôme d'Etat d'infirmier",
+        "source_id": "jorf:JORFTEXT000055168711",
+        "title": "Arrêté du 26 novembre 2026 portant cessation de fonctions et nomination au cabinet du ministre de l'enseignement supérieur, de la recherche et de l'espace",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160405",
-        "title": "Avis de vacance d'un emploi de sous-directeur",
+        "source_id": "jorf:JORFTEXT000055168720",
+        "title": "Décret du 30 novembre 2026 portant nomination de membres de la commission des sanctions de l'Agence française de lutte contre le dopage",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160415",
-        "title": "Avis de vacance d'un emploi de directeur adjoint de la direction départementale des finances publiques de la Mayenne",
+        "source_id": "jorf:JORFTEXT000055168732",
+        "title": "Liste des candidates et des candidats déclarés admis à l'issue des épreuves du concours de recrutement de conseillères et de conseillers de chambre régionale des comptes (session 2026)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055160426",
-        "title": "Demandes de changement de nom (Accès protégé textes 43 à 50)",
+        "source_id": "jorf:JORFTEXT000055168822",
+        "title": "Commissions et organes de contrôle",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168829",
+        "title": "Documents déposés",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168831",
+        "title": "Documents publiés",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168848",
+        "title": "Avis de vacance d'un emploi de directeur de l'économie, de l'emploi, du travail et des solidarités de Guadeloupe",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168859",
+        "title": "Avis de vacance d'un emploi de directeur de l'économie, de l'emploi, du travail et des solidarités de Guadeloupe",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168893",
+        "title": "Demandes de changement de nom (Accès protégé textes 80 à 106)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       }
     ],
@@ -1387,13 +1853,86 @@
         }
       }
     ],
-    "deterministically_unresolved_candidates": []
+    "deterministically_unresolved_candidates": [
+      {
+        "source_id": "jorf:JORFTEXT000055168678",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168818",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168820",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168824",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168827",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168833",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168835",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168837",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168840",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168843",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168871",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168875",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168880",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168882",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168884",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168886",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168888",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055168890",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      }
+    ]
   },
   "ready": false,
   "billing_blocked": true,
   "operational_status": "blocked_by_billing",
   "error_code": "ANTHROPIC_CREDIT_BALANCE_TOO_LOW",
   "error": "Anthropic API unavailable: insufficient credit balance.",
-  "created_at_utc": "2026-12-01T05:55:16.904636+00:00",
-  "updated_at_utc": "2026-12-01T05:55:16.904636+00:00"
+  "created_at_utc": "2026-12-01T22:36:36.474479+00:00",
+  "updated_at_utc": "2026-12-01T22:36:36.474479+00:00"
 }
