@@ -1,31 +1,31 @@
 {
   "schema": "lawradar-run-manifest-v1",
   "run": {
-    "id": "47570652393",
+    "id": "47653651774",
     "attempt": "1",
     "kind": "motor",
     "status": "skipped",
     "workflow": "Moteur LawRadar — livraison structurée",
-    "commit": "d88b71905a0c29f1491f166ebc1b94ea283166c1",
-    "url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/47570652393",
-    "created_at_utc": "2026-12-05T21:21:24.039586+00:00",
-    "duration_seconds": 10,
+    "commit": "d5ccead55d49478d54a8e2c4235a4a7027f85eca",
+    "url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/47653651774",
+    "created_at_utc": "2026-12-06T13:13:08.837597+00:00",
+    "duration_seconds": 8,
     "reason": "Anthropic n'a accepté aucun batch : solde de crédits insuffisant. File conservée ; reprise automatique espacée ou lancement manuel après rechargement."
   },
   "inputs": [
     {
       "path": "out/motor-input-resolved.json",
       "exists": true,
-      "bytes": 88375,
-      "sha256": "2003ff95b3acf1a51c1abba3c1f0383fc61df545ce5eb3c174c4e1911c8aaa05"
+      "bytes": 85727,
+      "sha256": "dc0c33775b4e9df7b44ec5f7aab355d3f2927b1cd044feea4e9ea5b15089376b"
     }
   ],
   "outputs": [
     {
       "path": "evidence/motor-batch-latest.json",
       "exists": true,
-      "bytes": 92694,
-      "sha256": "b2c87cb636638559aca937f822b6073e14ae3d99f6f9f83067bfca3efd834d16"
+      "bytes": 89828,
+      "sha256": "6097799d1f5e6ed4633ff4d816344e0ecbaa51cb79ec2f178df6a2b7e4403499"
     }
   ],
   "cost_estimate": {
