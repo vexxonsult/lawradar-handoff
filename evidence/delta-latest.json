@@ -13,44 +13,46 @@
     {
       "file": "jorf-summaries-latest.json",
       "status": "CHANGED",
-      "item_count": 4067,
-      "sha256": "efb73c2296a01811058a276d9361dabef58a65292ec86edfe48f4dafd76ee6ae",
-      "documents_sha256": "bb317c6e973743fcfab8574c27513222ad9a14b9ec34f97bc6f2dd925fbd6b44",
+      "item_count": 4153,
+      "sha256": "311585af1591d84941baa2968afbf9b0c4ad11a4a53d3c773400f3eddaba6805",
+      "documents_sha256": "51c8c133dae49ac7792fda6efd8cf89f539073c31fe25659c02ffac9c76871f8",
       "interpretation": null
     },
     {
       "file": "eurlex-oj-latest.json",
       "status": "CHANGED",
-      "item_count": 196,
-      "sha256": "7e752c8817ee2b061ff360db43dbd22f9225b259b0fd3c51cbfe53e4693b546e",
-      "documents_sha256": "1eb7271877bd9604a37ba3f667222a3f463bb3660302b3f3ddcc5626dabafe86",
+      "item_count": 0,
+      "sha256": "50ecd7616e7ed59943b7804b56c59161719e810791357eb8af4b5820ef5acec5",
+      "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     },
     {
       "file": "consultdd-latest.json",
-      "status": "UNCHANGED",
-      "item_count": 0,
-      "sha256": "a181b35a881d0b1368a17b1190eacb88946e05d1a7accce137f159326fdf13f3",
-      "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "status": "CHANGED",
+      "item_count": 2,
+      "sha256": "f26b40a9df6289709fab8b689ba2d13c9f7c8c1b63518ca9b666545cd295a2ba",
+      "documents_sha256": "e852b3bff47bdc8e4c02307d1fc4aca8fcc0f4fbfa3b7698c5e36740616c98cb",
       "interpretation": null
     },
     {
       "file": "status-latest.json",
       "status": "METADATA_CHANGED",
       "item_count": 0,
-      "sha256": "d051517597bf98801de98906e9c2eb224763a15c67dfd5ca90d6c7d8670fbb6d",
+      "sha256": "db22d102c8c85e6949e2bf70ff29c037e4d767676ac5e765c6447485b4ce78e5",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     }
   ],
   "changed_sources": [
     "jorf-summaries-latest.json",
-    "eurlex-oj-latest.json"
+    "eurlex-oj-latest.json",
+    "consultdd-latest.json"
   ],
   "evidence_change_detected": true,
   "supported_model_change_detected": true,
   "supported_changed_sources": [
-    "jorf-summaries-latest.json"
+    "jorf-summaries-latest.json",
+    "consultdd-latest.json"
   ],
   "model_input_required": true,
   "interpretation": null
