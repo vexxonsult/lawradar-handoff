@@ -1,46 +1,46 @@
 {
   "schema": "lawradar-run-manifest-v1",
   "run": {
-    "id": "48906278672",
+    "id": "49038147789",
     "attempt": "1",
     "kind": "collector",
     "status": "success",
     "workflow": "Collecte primaire DILA JORF",
-    "commit": "157dc613b5aa5fb263fc1bff57c4fbb953c688b5",
-    "url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/48906278672",
-    "created_at_utc": "2026-12-12T00:33:09.967666+00:00",
-    "duration_seconds": 142
+    "commit": "fc84103e5c69070c97e222f5eb7fd08e4c4233c6",
+    "url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/49038147789",
+    "created_at_utc": "2026-12-12T23:09:42.866935+00:00",
+    "duration_seconds": 200
   },
   "inputs": [
     {
       "path": "evidence/delta-latest.json",
       "exists": true,
-      "bytes": 2070,
-      "sha256": "b835f68179787bae56fa3d925a9f36686d6f259bbd47e40afa3a7ba10a3e4bc5"
+      "bytes": 2036,
+      "sha256": "016f29c6df949740f7fb88305fc0dce8ea66ed1b8a057d96b8050a85e56c3b8e"
     },
     {
       "path": "evidence/jorf-summaries-latest.json",
       "exists": true,
-      "bytes": 1910770,
-      "sha256": "9757f747dc3413188af11f26a6da234e60f4fa2835e83c13d4fa9ce9e60cbfaa"
+      "bytes": 1991297,
+      "sha256": "8ef8f5bb75f5dd871c1269b57a4c3ae24b85a7e8bf3bd7644cc9a2c01e981abf"
     },
     {
       "path": "evidence/jorf-candidate-excerpts-latest.json",
       "exists": true,
       "bytes": 5531324,
-      "sha256": "4a22a3338eb99a8db0b22ff49a577330b8443198e504f2ea664d713dde13d987"
+      "sha256": "0b96242afe72af1398297bbb8e9750ca59edbfaf0e21fddb6a761c0ebe86355b"
     },
     {
       "path": "evidence/eurlex-oj-latest.json",
       "exists": true,
-      "bytes": 1777,
-      "sha256": "acde5c652342996233c1d4e7e7ab4bca8d4b7a2f8dff6ce0fab3b448b1f4d30c"
+      "bytes": 90445,
+      "sha256": "839dd42c600e115bd0cf4a6359df97bc25f5cf9da8de26794181bdd3b89c3509"
     },
     {
       "path": "evidence/consultdd-latest.json",
       "exists": true,
       "bytes": 690,
-      "sha256": "16a1cb4a31714a2f3a89f017866afa1bce0d5fa93342a3903dc7af36a7e8045a"
+      "sha256": "125f35a20f69ec438777700fe8ce78cf81384e615eaa805d3eb00c1a95135d63"
     }
   ],
   "outputs": [
@@ -53,8 +53,8 @@
     {
       "path": "evidence/status-latest.json",
       "exists": true,
-      "bytes": 964,
-      "sha256": "a34ab70dae49a411a91212a10cc2f38db59465cdee0484f6873dd77cbdd12573"
+      "bytes": 965,
+      "sha256": "19d16179fae91e6a5070bab891970ecbe5f42b5644c3029c119c53bccc61c862"
     }
   ],
   "cost_estimate": {

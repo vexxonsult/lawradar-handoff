@@ -1,8 +1,34 @@
 {
   "schema": "lawradar-run-index-v1",
-  "generated_at_utc": "2026-12-12T19:28:28.419319+00:00",
+  "generated_at_utc": "2026-12-12T23:09:42.912243+00:00",
   "purpose": "Registre technique des derniers runs, sans interprétation des preuves.",
   "runs": [
+    {
+      "kind": "collector",
+      "status": "success",
+      "reason": null,
+      "run_id": "49038147789",
+      "run_url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/49038147789",
+      "workflow": "Collecte primaire DILA JORF",
+      "commit": "fc84103e5c69070c97e222f5eb7fd08e4c4233c6",
+      "created_at_utc": "2026-12-12T23:09:42.866935+00:00",
+      "duration_seconds": 200,
+      "inputs": {
+        "count": 5,
+        "missing": 0
+      },
+      "outputs": {
+        "count": 2,
+        "missing": 0
+      },
+      "cost": {
+        "status": "not_reported_by_provider",
+        "model": null,
+        "note": "Le fournisseur ne publie pas le détail des tokens dans ce run ; la durée et le nombre d'appels restent mesurés."
+      },
+      "errors": [],
+      "retries": 0
+    },
     {
       "kind": "motor",
       "status": "skipped",
@@ -23,32 +49,6 @@
       },
       "cost": {
         "status": "not_called",
-        "model": null,
-        "note": "Le fournisseur ne publie pas le détail des tokens dans ce run ; la durée et le nombre d'appels restent mesurés."
-      },
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "kind": "collector",
-      "status": "success",
-      "reason": null,
-      "run_id": "48906278672",
-      "run_url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/48906278672",
-      "workflow": "Collecte primaire DILA JORF",
-      "commit": "157dc613b5aa5fb263fc1bff57c4fbb953c688b5",
-      "created_at_utc": "2026-12-12T00:33:09.967666+00:00",
-      "duration_seconds": 142,
-      "inputs": {
-        "count": 5,
-        "missing": 0
-      },
-      "outputs": {
-        "count": 2,
-        "missing": 0
-      },
-      "cost": {
-        "status": "not_reported_by_provider",
         "model": null,
         "note": "Le fournisseur ne publie pas le détail des tokens dans ce run ; la durée et le nombre d'appels restent mesurés."
       },
