@@ -16,585 +16,163 @@
   },
   "motor_input": {
     "schema": "lawradar-motor-input-v1",
-    "report_date": "2026-12-15",
+    "report_date": "2026-12-16",
     "delta_changed_sources": [
-      "jorf-summaries-latest.json",
-      "consultdd-latest.json"
+      "jorf-summaries-latest.json"
     ],
     "handled_source_files": [
       "jorf-summaries-latest.json",
       "consultdd-latest.json"
     ],
-    "excluded_historical_candidates": [
-      {
-        "source_id": "jorf:JORFTEXT000000220639",
-        "publication_date": "2000-12-29",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000241109",
-        "publication_date": "2006-10-07",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000250594",
-        "publication_date": "2004-07-17",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000305911",
-        "publication_date": "1976-07-21",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000382296",
-        "publication_date": "1997-02-09",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000401865",
-        "publication_date": "2000-09-21",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000422094",
-        "publication_date": "2003-07-03",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000425470",
-        "publication_date": "2007-01-13",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000516442",
-        "publication_date": "1978-06-08",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000607176",
-        "publication_date": "2006-05-24",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000609345",
-        "publication_date": "2006-06-03",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000616722",
-        "publication_date": "1960-07-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000650278",
-        "publication_date": "2007-09-14",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000802856",
-        "publication_date": "1960-07-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000851106",
-        "publication_date": "1960-07-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000000868484",
-        "publication_date": "1960-07-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000019762341",
-        "publication_date": "2008-11-16",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000019918615",
-        "publication_date": "2008-12-14",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000020016112",
-        "publication_date": "2008-12-31",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000020756038",
-        "publication_date": "2009-06-19",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000023317091",
-        "publication_date": "2010-12-30",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000024249135",
-        "publication_date": "2011-06-26",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000025414236",
-        "publication_date": "2012-02-29",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000025489865",
-        "publication_date": "2012-03-13",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000028396052",
-        "publication_date": "2013-12-28",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000030160460",
-        "publication_date": "2015-01-30",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000030890003",
-        "publication_date": "2015-07-16",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000031939947",
-        "publication_date": "2016-01-30",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000031963717",
-        "publication_date": "2016-02-02",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000036681934",
-        "publication_date": "2018-03-08",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000037111987",
-        "publication_date": "2018-06-28",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000037182215",
-        "publication_date": "2018-07-12",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000037627510",
-        "publication_date": "2018-11-21",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000038486049",
-        "publication_date": "2019-05-18",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000039402704",
-        "publication_date": "2019-11-21",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000039440006",
-        "publication_date": "2019-12-03",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000039666574",
-        "publication_date": "2019-12-26",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000039700158",
-        "publication_date": "2019-12-31",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000039780349",
-        "publication_date": "2020-01-07",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000042044408",
-        "publication_date": "2020-06-27",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000042713256",
-        "publication_date": "2020-12-23",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000042738291",
-        "publication_date": "2020-12-26",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000043306454",
-        "publication_date": "2021-03-31",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000044638867",
-        "publication_date": "2021-12-31",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000045317441",
-        "publication_date": "2022-03-09",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000045388810",
-        "publication_date": "2022-03-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000045389047",
-        "publication_date": "2022-03-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000046113484",
-        "publication_date": "2022-07-30",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000049199504",
-        "publication_date": "2024-02-27",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000049246872",
-        "publication_date": "2024-03-08",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000051368392",
-        "publication_date": "2025-03-25",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000051576480",
-        "publication_date": "2025-05-10",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000052076599",
-        "publication_date": "2025-08-12",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000053096164",
-        "publication_date": "2025-12-21",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000053773136",
-        "publication_date": "2026-04-08",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000053793585",
-        "publication_date": "2026-04-11",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000054103538",
-        "publication_date": "2026-05-16",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055119241",
-        "publication_date": "2026-11-22",
-        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
-      }
-    ],
+    "excluded_historical_candidates": [],
     "excluded_routine_candidates": [
       {
-        "source_id": "jorf:JORFTEXT000055253134",
-        "title": "Arrêté du 3 décembre 2026 modifiant l'arrêté du 27 avril 2011 fixant les programmes, les conditions d'organisation et de déroulement ainsi que les coefficients attribués aux différentes épreuves des concours prévus à l'article 13-1 du décret n° 2008-952 du 12 septembre 2008 portant statut particulier du corps des sous-officiers de gendarmerie",
+        "source_id": "jorf:JORFTEXT000055259693",
+        "title": "Arrêté du 14 décembre 2026 fixant les modalités d'organisation et le nombre de postes offerts aux concours d'officiers de police de la police nationale au titre de la session 2027",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253238",
-        "title": "Arrêté du 11 décembre 2026 portant répartition des postes offerts au titre de l'année universitaire 2027-2028 au concours d'internat à titre étranger donnant accès au troisième cycle spécialisé des études pharmaceutiques",
+        "source_id": "jorf:JORFTEXT000055259711",
+        "title": "Décision du 11 décembre 2026 portant délégation de signature (direction des libertés publiques et des affaires juridiques)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253297",
-        "title": "Arrêté du 14 décembre 2026 portant ouverture de crédits de fonds de concours",
+        "source_id": "jorf:JORFTEXT000055259776",
+        "title": "Arrêté du 8 décembre 2026 portant transfert d'affectation de biens du ministère des transports au bénéfice du ministère des armées et des anciens combattants",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253404",
-        "title": "Arrêté du 14 décembre 2026 relatif à la composition du cabinet du Premier ministre",
+        "source_id": "jorf:JORFTEXT000055259785",
+        "title": "Arrêté du 10 décembre 2026 modifiant l'arrêté du 17 novembre 2016 fixant les règles relatives au concours d'admission de l'Ecole polytechnique",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253411",
-        "title": "Arrêté du 26 novembre 2026 portant nomination des membres du jury de l'examen technique d'officier de police judiciaire de la police nationale",
+        "source_id": "jorf:JORFTEXT000055260376",
+        "title": "Décision du 11 décembre 2026 portant délégation de signature (secrétaire général de la conférence ministérielle sur les 20 ans des principes et engagements de Paris concernant les enfants et les conflits armés)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253414",
-        "title": "Arrêté du 3 décembre 2026 portant nomination au cabinet du ministre de l'intérieur",
+        "source_id": "jorf:JORFTEXT000055260495",
+        "title": "Décision n° 2026-52 du 2 décembre 2026 portant délégation de signature (Caisse nationale de solidarité pour l'autonomie)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253422",
-        "title": "Arrêté du 3 novembre 2026 portant nomination d'une commissaire du Gouvernement auprès du groupement d'intérêt public dénommé « Agence nationale de lutte contre l'illettrisme »",
+        "source_id": "jorf:JORFTEXT000055260872",
+        "title": "Décret du 15 décembre 2026 portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents, francisation de noms et de prénoms et libération de l'allégeance française (Accès protégé)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253425",
-        "title": "Arrêté du 6 novembre 2026 portant nomination au cabinet de la ministre de la transition écologique, de la biodiversité et des négociations internationales sur le climat et la nature",
+        "source_id": "jorf:JORFTEXT000055260882",
+        "title": "Arrêté du 11 décembre 2026 portant nomination au conseil d'administration de l'Ecole nationale de la magistrature",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253433",
-        "title": "Arrêté du 4 décembre 2026 portant nomination complémentaire des conseillers prud'hommes pour le mandat prud'homal 2026-2029",
+        "source_id": "jorf:JORFTEXT000055260884",
+        "title": "Arrêté du 11 décembre 2026 portant nomination et titularisation dans le corps interministériel des attachés d'administration de l'Etat (Conseil d'Etat et Cour nationale du droit d'asile)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253460",
-        "title": "Arrêté du 8 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260886",
+        "title": "Arrêté du 14 décembre 2026 portant nomination du jury du concours d'accès à la profession de greffier de tribunal de commerce prévu par l'article R. 742-6-2 du code de commerce",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253471",
-        "title": "Arrêté du 8 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260896",
+        "title": "Arrêté du 30 novembre 2026 portant nomination du directeur de l'Ecole nationale supérieure des mines d'Albi-Carmaux",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253475",
-        "title": "Arrêté du 8 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260898",
+        "title": "Arrêté du 9 décembre 2026 portant admission à la retraite (attachés d'administration de l'Etat)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253479",
-        "title": "Arrêté du 8 décembre 2026 portant nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260900",
+        "title": "Arrêté du 15 décembre 2026 portant nomination (Contrôle général économique et financier)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253488",
-        "title": "Arrêté du 8 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260907",
+        "title": "Arrêté du 11 décembre 2026 portant nomination (administration centrale)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253492",
-        "title": "Arrêté du 9 décembre 2026 portant nomination au cabinet du garde des sceaux, ministre de la justice",
+        "source_id": "jorf:JORFTEXT000055260922",
+        "title": "Décret du 14 décembre 2026 portant nomination au conseil d'administration de l'Etablissement français du sang",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253499",
-        "title": "Arrêté du 9 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260970",
+        "title": "Arrêté du 1er décembre 2026 portant nomination (directions régionales des affaires culturelles)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253503",
-        "title": "Arrêté du 9 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260972",
+        "title": "Arrêté du 14 décembre 2026 portant nomination au conseil d'administration de l'Ecole nationale supérieure des arts décoratifs",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253513",
-        "title": "Arrêté du 9 décembre 2026 portant nomination d'un commissaire de justice salarié (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055260975",
+        "title": "Arrêté du 10 décembre 2026 portant nomination du directeur de l'Université de Mayotte",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253518",
-        "title": "Arrêté du 9 décembre 2026 portant nomination d'une commissaire de justice salariée (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055261095",
+        "title": "Décision n° 2026-706 du 14 décembre 2026 portant nomination d'une personnalité indépendante au conseil d'administration de la société Radio France",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253523",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "source_id": "jorf:JORFTEXT000055261117",
+        "title": "Arrêté du 11 décembre 2026 fixant le nombre de postes ouverts à l'examen professionnel pour l'accès au cadre d'emplois des ingénieurs en chef territoriaux (session 2027)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253527",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253531",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253535",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253539",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253543",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253552",
-        "title": "Arrêté du 10 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253564",
-        "title": "Arrêté du 14 décembre 2026 portant nomination (Contrôle général économique et financier)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253571",
-        "title": "Arrêté du 11 décembre 2026 portant cessation de fonctions au cabinet de la ministre de l'agriculture, de l'agro-alimentaire et de la souveraineté alimentaire",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253580",
-        "title": "Arrêté du 7 décembre 2026 portant nomination du collège des évaluateurs centraux",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253583",
-        "title": "Arrêté du 10 décembre 2026 portant nomination au cabinet de la ministre de l'aménagement du territoire et de la décentralisation",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253591",
-        "title": "Arrêté du 9 décembre 2026 portant nomination dans l'emploi d'administrateur des douanes et droits indirects",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253594",
-        "title": "Arrêté du 23 novembre 2026 portant nomination aux fonctions de directeur de l'Observatoire astronomique de Strasbourg",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253796",
-        "title": "Arrêté n° 20267509 du 9 décembre 2026 fixant le nombre de postes ouverts à l'examen professionnel pour l'accès au cadre d'emplois des administrateurs territoriaux (session 2027)",
-        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253814",
+        "source_id": "jorf:JORFTEXT000055261139",
         "title": "Commissions et organes de contrôle",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253821",
+        "source_id": "jorf:JORFTEXT000055261146",
+        "title": "Documents déposés",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261148",
         "title": "Documents publiés",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253831",
-        "title": "Avis de vacance d'un emploi de directeur adjoint de la direction régionale des finances publiques de la Martinique",
+        "source_id": "jorf:JORFTEXT000055261160",
+        "title": "Avis de vacance d'un emploi de directeur de projet",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253840",
-        "title": "Avis de vacance d'un emploi de directeur adjoint du centre de ressources, d'expertise et de performance sportive (CREPS) de Montpellier",
+        "source_id": "jorf:JORFTEXT000055261177",
+        "title": "Avis de vacance d'un emploi d'expert de haut niveau, secrétaire général de la Conférence des Parties (COP) de la région Normandie (administration territoriale : région Normandie)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       },
       {
-        "source_id": "jorf:JORFTEXT000055253899",
-        "title": "Demandes de changement de nom (Accès protégé textes 90 à 104)",
+        "source_id": "jorf:JORFTEXT000055261206",
+        "title": "Avis de vacance d'un emploi de sous-directeur",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261222",
+        "title": "Avis de vacance d'un emploi de sous-directeur",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261238",
+        "title": "Avis de vacance d'un emploi de direction du ministère de la justice (groupe III) (adjoint au directeur des services pénitentiaires de l'outre-mer)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261269",
+        "title": "Demandes de changement de nom (Accès protégé textes 104 à 120)",
         "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
       }
     ],
-    "excluded_no_economic_friction_candidates": [
-      {
-        "source_id": "jorf:JORFTEXT000055253598",
-        "title": "Avis relatif à l'extension d'un accord conclu dans le cadre de la convention collective nationale du personnel des entreprises de manutention ferroviaire et travaux connexes",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253603",
-        "title": "Avis relatif à l'extension d'un avenant à la convention collective nationale des activités de marchés financiers",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253608",
-        "title": "Avis relatif à l'extension d'un avenant à la convention collective nationale de l'esthétique-cosmétique et de l'enseignement technique et professionnel lié aux métiers de l'esthétique et de la parfumerie",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253613",
-        "title": "Avis relatif à l'extension d'un avenant à la convention collective nationale du personnel des agences générales d'assurances",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253618",
-        "title": "Avis relatif à l'extension d'un avenant et d'un accord paritaire national conclus dans le cadre de la convention collective nationale des services de l'automobile",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253623",
-        "title": "Avis relatif à l'extension d'un avenant à la convention collective nationale des 5 branches industries alimentaires diverses",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      },
-      {
-        "source_id": "jorf:JORFTEXT000055253628",
-        "title": "Avis relatif à l'extension d'un avenant à un accord conclu dans le cadre de la convention collective nationale des entreprises artistiques et culturelles",
-        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
-        "discovery": {
-          "schema": "lawradar-opportunity-discovery-v1",
-          "status": "NOT_A_WATCH_CANDIDATE",
-          "score": 0,
-          "triggers": [],
-          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
-        }
-      }
-    ],
+    "excluded_no_economic_friction_candidates": [],
     "rules": "Preuves locales diffées uniquement ; réapparition historique et routine administrative explicite = filtrées avec trace ; les autres textes primaires disponibles reçoivent une lecture factuelle. Une friction détectée ouvre seulement une enquête, jamais une opportunité confirmée ; inconnu = UNRESOLVED.",
     "candidates": [
       {
@@ -1597,13 +1175,110 @@
         }
       }
     ],
-    "deterministically_unresolved_candidates": []
+    "deterministically_unresolved_candidates": [
+      {
+        "source_id": "jorf:JORFTEXT000055260196",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260875",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260879",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260890",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260893",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260913",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260915",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260917",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260919",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260979",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055260986",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261004",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261101",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261135",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261137",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261141",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261144",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261150",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261152",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261155",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261254",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261260",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261264",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055261267",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      }
+    ]
   },
   "ready": false,
   "billing_blocked": true,
   "operational_status": "blocked_by_billing",
   "error_code": "ANTHROPIC_CREDIT_BALANCE_TOO_LOW",
   "error": "Anthropic API unavailable: insufficient credit balance.",
-  "created_at_utc": "2026-12-16T00:12:00.162194+00:00",
-  "updated_at_utc": "2026-12-16T00:12:00.162194+00:00"
+  "created_at_utc": "2026-12-16T07:41:46.452282+00:00",
+  "updated_at_utc": "2026-12-16T07:41:46.452282+00:00"
 }

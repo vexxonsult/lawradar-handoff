@@ -1,8 +1,34 @@
 {
   "schema": "lawradar-run-index-v1",
-  "generated_at_utc": "2026-12-16T02:59:26.664412+00:00",
+  "generated_at_utc": "2026-12-16T07:41:46.825469+00:00",
   "purpose": "Registre technique des derniers runs, sans interprétation des preuves.",
   "runs": [
+    {
+      "kind": "motor",
+      "status": "skipped",
+      "reason": "Anthropic n'a accepté aucun batch : solde de crédits insuffisant. File conservée ; reprise automatique espacée ou lancement manuel après rechargement.",
+      "run_id": "49746015631",
+      "run_url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/49746015631",
+      "workflow": "Moteur LawRadar — livraison structurée",
+      "commit": "dec961db3f2ce85651e4356574cab5f125e877ce",
+      "created_at_utc": "2026-12-16T07:41:46.795093+00:00",
+      "duration_seconds": 9,
+      "inputs": {
+        "count": 1,
+        "missing": 0
+      },
+      "outputs": {
+        "count": 1,
+        "missing": 0
+      },
+      "cost": {
+        "status": "not_called",
+        "model": null,
+        "note": "Le fournisseur ne publie pas le détail des tokens dans ce run ; la durée et le nombre d'appels restent mesurés."
+      },
+      "errors": [],
+      "retries": 0
+    },
     {
       "kind": "collector",
       "status": "success",
@@ -23,32 +49,6 @@
       },
       "cost": {
         "status": "not_reported_by_provider",
-        "model": null,
-        "note": "Le fournisseur ne publie pas le détail des tokens dans ce run ; la durée et le nombre d'appels restent mesurés."
-      },
-      "errors": [],
-      "retries": 0
-    },
-    {
-      "kind": "motor",
-      "status": "skipped",
-      "reason": "Anthropic n'a accepté aucun batch : solde de crédits insuffisant. File conservée ; reprise automatique espacée ou lancement manuel après rechargement.",
-      "run_id": "49681056657",
-      "run_url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/49681056657",
-      "workflow": "Moteur LawRadar — livraison structurée",
-      "commit": "d5d26ced9c5b8c63010698f04fb45671b665234a",
-      "created_at_utc": "2026-12-16T00:12:00.308653+00:00",
-      "duration_seconds": 5,
-      "inputs": {
-        "count": 1,
-        "missing": 0
-      },
-      "outputs": {
-        "count": 1,
-        "missing": 0
-      },
-      "cost": {
-        "status": "not_called",
         "model": null,
         "note": "Le fournisseur ne publie pas le détail des tokens dans ce run ; la durée et le nombre d'appels restent mesurés."
       },
