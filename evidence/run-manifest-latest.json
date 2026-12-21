@@ -1,22 +1,22 @@
 {
   "schema": "lawradar-run-manifest-v1",
   "run": {
-    "id": "50793168714",
+    "id": "50850961484",
     "attempt": "1",
     "kind": "collector",
     "status": "success",
     "workflow": "Collecte primaire DILA JORF",
-    "commit": "a9c7616c2541f00376e985ffc2568682069627c2",
-    "url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/50793168714",
-    "created_at_utc": "2026-12-21T11:47:42.722874+00:00",
-    "duration_seconds": 220
+    "commit": "17b81927a07ef8e13f2af850b8d7129465b01ab7",
+    "url": "https://github.com/vexxonsult/lawradar-handoff/actions/runs/50850961484",
+    "created_at_utc": "2026-12-21T16:55:20.822324+00:00",
+    "duration_seconds": 189
   },
   "inputs": [
     {
       "path": "evidence/delta-latest.json",
       "exists": true,
-      "bytes": 2014,
-      "sha256": "0bdb45eeb49f85c0f87d377b63189fcd7b705fa70b7feffd790ece6336b1b096"
+      "bytes": 1933,
+      "sha256": "417abfa8c1cc8004068c0ce72baf71f9e9181ace75057b5a4b58c13a70bee20a"
     },
     {
       "path": "evidence/jorf-summaries-latest.json",
@@ -34,13 +34,13 @@
       "path": "evidence/eurlex-oj-latest.json",
       "exists": true,
       "bytes": 1777,
-      "sha256": "8223b4e506016e6c908b70ac1b1935c3856b73b05174963525c0c47053c6f0f5"
+      "sha256": "d3f4b10fbf403313bec695139f2d3bec81c99051e38f45c9401e055d70e42ebb"
     },
     {
       "path": "evidence/consultdd-latest.json",
       "exists": true,
       "bytes": 690,
-      "sha256": "053127fe38853bdac3514ba4eea95079b0b86d0e2a6fbb3b77e031a0db20e3cd"
+      "sha256": "7e2f9e8d0127b87ca23f9f2d7dcf0de03476976419f186a6b2ebcbe6f39a8f66"
     }
   ],
   "outputs": [
@@ -54,7 +54,7 @@
       "path": "evidence/status-latest.json",
       "exists": true,
       "bytes": 965,
-      "sha256": "275044f25f3a7bf1ac95ed69e39030e53c32c2e882e43235cefa2c7e0f57f80c"
+      "sha256": "a273d9733f286a5e6e1ced1f3904d86f8dc48320e30bc6962d5c784b66a44b31"
     }
   ],
   "cost_estimate": {

@@ -12,7 +12,7 @@
     },
     {
       "file": "jorf-summaries-latest.json",
-      "status": "CHANGED",
+      "status": "UNCHANGED",
       "item_count": 5145,
       "sha256": "ddde477ac3bfabee12e58bc6a4d642e92dd6f1428ca2aed137df6a1404d08985",
       "documents_sha256": "c8fe9181f4a3a4519ef9804d9a02d826c565647dcc4f68396c1b4b9144566e14",
@@ -20,7 +20,7 @@
     },
     {
       "file": "eurlex-oj-latest.json",
-      "status": "METADATA_CHANGED",
+      "status": "UNCHANGED",
       "item_count": 0,
       "sha256": "06a3bd9b62263f225963b79e4cee510a9078834292bb67fbf50aa6ac87681f77",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -36,21 +36,17 @@
     },
     {
       "file": "status-latest.json",
-      "status": "METADATA_CHANGED",
+      "status": "UNCHANGED",
       "item_count": 0,
       "sha256": "48330c014a7de8e931a520d24c96c8360b251447ed7e7fee780aafc63cb878f6",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     }
   ],
-  "changed_sources": [
-    "jorf-summaries-latest.json"
-  ],
-  "evidence_change_detected": true,
-  "supported_model_change_detected": true,
-  "supported_changed_sources": [
-    "jorf-summaries-latest.json"
-  ],
-  "model_input_required": true,
+  "changed_sources": [],
+  "evidence_change_detected": false,
+  "supported_model_change_detected": false,
+  "supported_changed_sources": [],
+  "model_input_required": false,
   "interpretation": null
 }
