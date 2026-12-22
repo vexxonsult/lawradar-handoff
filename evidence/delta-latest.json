@@ -12,17 +12,17 @@
     },
     {
       "file": "jorf-summaries-latest.json",
-      "status": "UNCHANGED",
-      "item_count": 5145,
-      "sha256": "ddde477ac3bfabee12e58bc6a4d642e92dd6f1428ca2aed137df6a1404d08985",
-      "documents_sha256": "c8fe9181f4a3a4519ef9804d9a02d826c565647dcc4f68396c1b4b9144566e14",
+      "status": "CHANGED",
+      "item_count": 5060,
+      "sha256": "430eb0354a0360db53b8d3826af757c85c830cf827866b65f873980a3d790731",
+      "documents_sha256": "04a11dc2262aa1f05bfb70a81cae0403150dfac94f765fea1761ab4b3dece1bd",
       "interpretation": null
     },
     {
       "file": "eurlex-oj-latest.json",
-      "status": "UNCHANGED",
+      "status": "METADATA_CHANGED",
       "item_count": 0,
-      "sha256": "06a3bd9b62263f225963b79e4cee510a9078834292bb67fbf50aa6ac87681f77",
+      "sha256": "9d8c5542f27e01b42fba437890bda9ec61fe673d965c349443806d8839a396f7",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     },
@@ -36,17 +36,21 @@
     },
     {
       "file": "status-latest.json",
-      "status": "UNCHANGED",
+      "status": "METADATA_CHANGED",
       "item_count": 0,
-      "sha256": "48330c014a7de8e931a520d24c96c8360b251447ed7e7fee780aafc63cb878f6",
+      "sha256": "8b71b621910817d3b88bf9714e8c3c48bafbf2264759e1bc535e491f23cef732",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     }
   ],
-  "changed_sources": [],
-  "evidence_change_detected": false,
-  "supported_model_change_detected": false,
-  "supported_changed_sources": [],
-  "model_input_required": false,
+  "changed_sources": [
+    "jorf-summaries-latest.json"
+  ],
+  "evidence_change_detected": true,
+  "supported_model_change_detected": true,
+  "supported_changed_sources": [
+    "jorf-summaries-latest.json"
+  ],
+  "model_input_required": true,
   "interpretation": null
 }
