@@ -13,43 +13,45 @@
     {
       "file": "jorf-summaries-latest.json",
       "status": "CHANGED",
-      "item_count": 5060,
-      "sha256": "430eb0354a0360db53b8d3826af757c85c830cf827866b65f873980a3d790731",
-      "documents_sha256": "04a11dc2262aa1f05bfb70a81cae0403150dfac94f765fea1761ab4b3dece1bd",
+      "item_count": 5013,
+      "sha256": "73457cfe4e4dd7b8f6187175cc2e76dc5ff7036e7d3fadf9f45ed2b68deceef9",
+      "documents_sha256": "a38650cac2c2b5021b789bd5d532f122d86fdbadbe212e5bb24da4d175359589",
       "interpretation": null
     },
     {
       "file": "eurlex-oj-latest.json",
       "status": "METADATA_CHANGED",
       "item_count": 0,
-      "sha256": "9d8c5542f27e01b42fba437890bda9ec61fe673d965c349443806d8839a396f7",
+      "sha256": "acd0244d4d78390b64245eb6535fce8bae2a16d5aaa6d3b9c73019d7f035a2e1",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     },
     {
       "file": "consultdd-latest.json",
-      "status": "UNCHANGED",
-      "item_count": 0,
-      "sha256": "a181b35a881d0b1368a17b1190eacb88946e05d1a7accce137f159326fdf13f3",
-      "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "status": "CHANGED",
+      "item_count": 1,
+      "sha256": "fda76bef0fe6fa259ba574efe72e5ce26671c85b45ba89d0053418cb4d82551a",
+      "documents_sha256": "b5a28739e48e38984646bd7804a82e74bb7bbd902d0902987c7d4c7918e08914",
       "interpretation": null
     },
     {
       "file": "status-latest.json",
       "status": "METADATA_CHANGED",
       "item_count": 0,
-      "sha256": "8b71b621910817d3b88bf9714e8c3c48bafbf2264759e1bc535e491f23cef732",
+      "sha256": "061e0366589b30f9fed230baf55afa9197d83285a9f4be4aef1149d6e45a4eeb",
       "documents_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
       "interpretation": null
     }
   ],
   "changed_sources": [
-    "jorf-summaries-latest.json"
+    "jorf-summaries-latest.json",
+    "consultdd-latest.json"
   ],
   "evidence_change_detected": true,
   "supported_model_change_detected": true,
   "supported_changed_sources": [
-    "jorf-summaries-latest.json"
+    "jorf-summaries-latest.json",
+    "consultdd-latest.json"
   ],
   "model_input_required": true,
   "interpretation": null
