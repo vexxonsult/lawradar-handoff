@@ -16,17 +16,311 @@
   },
   "motor_input": {
     "schema": "lawradar-motor-input-v1",
-    "report_date": "2026-12-24",
+    "report_date": "2026-12-26",
     "delta_changed_sources": [
+      "jorf-summaries-latest.json",
       "eurlex-oj-latest.json"
     ],
     "handled_source_files": [
       "jorf-summaries-latest.json",
       "consultdd-latest.json"
     ],
-    "excluded_historical_candidates": [],
-    "excluded_routine_candidates": [],
-    "excluded_no_economic_friction_candidates": [],
+    "excluded_historical_candidates": [
+      {
+        "source_id": "jorf:JORFTEXT000054311316",
+        "publication_date": "2026-06-26",
+        "reason": "HISTORICAL_REAPPEARANCE_OUTSIDE_CURRENT_COVERAGE"
+      }
+    ],
+    "excluded_routine_candidates": [
+      {
+        "source_id": "jorf:JORFTEXT000055345806",
+        "title": "Décision du 22 décembre 2026 portant délégation de signature (direction générale de la gendarmerie nationale, direction des ressources humaines de la gendarmerie nationale)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055345816",
+        "title": "Décision du 23 décembre 2026 portant délégation de signature (direction de l'évaluation de la performance, de l'achat, des finances et de l'immobilier)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346072",
+        "title": "Arrêté du 18 décembre 2026 portant modification de l'arrêté du 21 mai 2026 portant délégation de signature (Conseil d'Etat)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346342",
+        "title": "Arrêté du 23 décembre 2026 portant ouverture des concours d'admission au cycle de formation des élèves attachés d'administration hospitalière",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346365",
+        "title": "Arrêté du 23 décembre 2026 portant ouverture des concours d'admission au cycle de formation des élèves directeurs des soins de la fonction publique hospitalière",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346474",
+        "title": "Arrêté du 21 décembre 2026 modifiant l'organisation des concours de la branche surveillance pour le recrutement de personnels de catégorie C des ministères économiques et financiers au titre de l'année 2026",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346489",
+        "title": "Arrêté du 22 décembre 2026 fixant le nombre de places offertes aux concours externes pour le recrutement de contrôleurs des finances publiques au titre de l'année 2027",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346582",
+        "title": "Arrêté du 18 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346588",
+        "title": "Arrêté du 23 décembre 2026 portant admission à la retraite (administrateurs de l'Etat)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346595",
+        "title": "Décret du 21 décembre 2026 portant rectification de décrets de naturalisation, réintégration, libération des liens d'allégeance à l'égard de la France et francisation de noms et prénoms (Accès protégé)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346598",
+        "title": "Décret du 23 décembre 2026 portant naturalisation, réintégration, mention d'enfants mineurs bénéficiant de l'effet collectif attaché à l'acquisition de la nationalité française par leurs parents et francisation de noms et de prénoms (Accès protégé)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346602",
+        "title": "Décret du 22 décembre 2026 portant nomination et promotion dans la réserve opérationnelle",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346608",
+        "title": "Arrêté du 22 décembre 2026 portant nomination (administration centrale)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346614",
+        "title": "Arrêté du 22 décembre 2026 portant nomination d'administrateurs au conseil d'administration de la Caisse nationale des industries électriques et gazières",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346617",
+        "title": "Décret du 22 décembre 2026 portant nomination (magistrature)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346625",
+        "title": "Décret du 22 décembre 2026 portant détachement (magistrature) - Mme FABRE (Pauline)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346652",
+        "title": "Décret du 23 décembre 2026 portant admission à la retraite (Conseil d'Etat) - Mme VESTUR (Hélène)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346661",
+        "title": "Décret du 23 décembre 2026 portant nomination (magistrature)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346665",
+        "title": "Décret du 23 décembre 2026 portant nomination (magistrature)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346672",
+        "title": "Décret du 23 décembre 2026 portant maintien en détachement (magistrature) - Mme MAXWELL (Caroline)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346692",
+        "title": "Arrêté du 18 décembre 2026 portant nomination d'une société d'exercice libéral à responsabilité limitée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346702",
+        "title": "Arrêté du 18 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346706",
+        "title": "Arrêté du 18 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346716",
+        "title": "Arrêté du 18 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346720",
+        "title": "Arrêté du 18 décembre 2026 portant nomination d'une greffière de tribunal de commerce salariée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346730",
+        "title": "Arrêté du 21 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346739",
+        "title": "Arrêté du 21 décembre 2026 portant dissolution d'une société civile professionnelle et nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346750",
+        "title": "Arrêté du 21 décembre 2026 portant nomination d'un notaire salarié (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346754",
+        "title": "Arrêté du 21 décembre 2026 relatif à une société d'exercice libéral à responsabilité limitée et portant nomination d'une notaire (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346770",
+        "title": "Arrêté du 21 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346774",
+        "title": "Arrêté du 21 décembre 2026 portant nomination d'une notaire salariée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346778",
+        "title": "Arrêté du 21 décembre 2026 portant nomination d'une société d'exercice libéral par actions simplifiée (officiers publics ou ministériels)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346794",
+        "title": "Arrêté du 22 décembre 2026 portant nomination (administration centrale)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346800",
+        "title": "Arrêté du 16 décembre 2026 portant admission à la retraite (administrateurs des postes et télécommunications)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346802",
+        "title": "Arrêté du 22 décembre 2026 portant nomination (administration centrale)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346807",
+        "title": "Arrêté du 22 décembre 2026 portant nomination dans le grade d'ingénieur au troisième grade (corps des ingénieurs des mines)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346884",
+        "title": "Décret du 23 décembre 2026 portant nomination (direction départementale des finances publiques)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346895",
+        "title": "Arrêté du 21 décembre 2026 portant nomination (agents comptables)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346897",
+        "title": "Arrêté du 22 décembre 2026 portant nomination au conseil d'administration et au comité de surveillance de la Caisse d'amortissement de la dette sociale et au conseil de surveillance du Fonds de réserve pour les retraites",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346998",
+        "title": "Arrêté du 24 décembre 2026 autorisant au titre de l'année 2027 l'ouverture de concours sur titres et travaux pour le recrutement d'un chargé de recherche de classe normale à l'Institut national d'études démographiques",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347010",
+        "title": "Arrêté du 24 décembre 2026 autorisant au titre de l'année 2027 l'ouverture de concours sur titres et travaux pour le recrutement de deux directeurs de recherche de 2e classe à l'Institut national d'études démographiques",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347025",
+        "title": "Avis de vacance d'un emploi de directeur de projet",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347049",
+        "title": "Avis fixant le nombre de places offertes aux concours externes pour le recrutement de contrôleurs des finances publiques au titre de l'année 2027",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347053",
+        "title": "Avis modifiant l'organisation des concours de la branche surveillance pour le recrutement de personnels de catégorie C des ministères économiques et financiers au titre de l'année 2026",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347060",
+        "title": "Demandes de changement de nom (Accès protégé textes 117 à 138)",
+        "reason": "ROUTINE_PUBLIC_ADMINISTRATION_TITLE"
+      }
+    ],
+    "excluded_no_economic_friction_candidates": [
+      {
+        "source_id": "jorf:JORFTEXT000055346917",
+        "title": "Arrêté du 16 décembre 2026 portant extension d'un avenant à la convention collective nationale des bureaux d'études techniques, des cabinets d'ingénieurs-conseils et des sociétés de conseils (n° 1486)",
+        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
+        "discovery": {
+          "schema": "lawradar-opportunity-discovery-v1",
+          "status": "NOT_A_WATCH_CANDIDATE",
+          "score": 0,
+          "triggers": [],
+          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
+        }
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346929",
+        "title": "Arrêté du 18 décembre 2026 portant extension d'un avenant à la convention collective nationale de la boucherie, boucherie-charcuterie-traiteur, poissonnerie (détail et gros), écailler, traiteur de la mer (n° 3254)",
+        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
+        "discovery": {
+          "schema": "lawradar-opportunity-discovery-v1",
+          "status": "NOT_A_WATCH_CANDIDATE",
+          "score": 0,
+          "triggers": [],
+          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
+        }
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346938",
+        "title": "Arrêté du 21 décembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale de l'industrie des tuiles et briques (n° 1170)",
+        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
+        "discovery": {
+          "schema": "lawradar-opportunity-discovery-v1",
+          "status": "NOT_A_WATCH_CANDIDATE",
+          "score": 0,
+          "triggers": [],
+          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
+        }
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346951",
+        "title": "Arrêté du 21 décembre 2026 portant extension d'un accord conclu dans le cadre de la convention collective nationale des personnels des sociétés anonymes et fondations d'HLM (n° 2150)",
+        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
+        "discovery": {
+          "schema": "lawradar-opportunity-discovery-v1",
+          "status": "NOT_A_WATCH_CANDIDATE",
+          "score": 0,
+          "triggers": [],
+          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
+        }
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346972",
+        "title": "Arrêté du 21 décembre 2026 portant extension d'un accord national conclu dans le secteur du travail temporaire (IDCC 1413 et 2378)",
+        "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE",
+        "discovery": {
+          "schema": "lawradar-opportunity-discovery-v1",
+          "status": "NOT_A_WATCH_CANDIDATE",
+          "score": 0,
+          "triggers": [],
+          "reason": "INDIVIDUAL_OR_INTERNAL_ACT_TITLE"
+        }
+      }
+    ],
     "rules": "Preuves locales diffées uniquement ; réapparition historique et routine administrative explicite = filtrées avec trace ; les autres textes primaires disponibles reçoivent une lecture factuelle. Une friction détectée ouvre seulement une enquête, jamais une opportunité confirmée ; inconnu = UNRESOLVED.",
     "candidates": [
       {
@@ -1029,13 +1323,38 @@
         }
       }
     ],
-    "deterministically_unresolved_candidates": []
+    "deterministically_unresolved_candidates": [
+      {
+        "source_id": "jorf:JORFTEXT000055345921",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346385",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346820",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055346984",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347044",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      },
+      {
+        "source_id": "jorf:JORFTEXT000055347057",
+        "reason": "PRIMARY_TEXT_EMPTY"
+      }
+    ]
   },
   "ready": false,
   "billing_blocked": true,
   "operational_status": "blocked_by_billing",
   "error_code": "ANTHROPIC_CREDIT_BALANCE_TOO_LOW",
   "error": "Anthropic API unavailable: insufficient credit balance.",
-  "created_at_utc": "2026-12-26T10:54:22.906349+00:00",
-  "updated_at_utc": "2026-12-26T10:54:22.906349+00:00"
+  "created_at_utc": "2026-12-26T20:06:59.353097+00:00",
+  "updated_at_utc": "2026-12-26T20:06:59.353097+00:00"
 }
